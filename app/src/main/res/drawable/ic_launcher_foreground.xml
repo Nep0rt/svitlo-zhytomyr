@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Тонке світлове кільце (цикл доби) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#29FFFFFF"
+        android:strokeWidth="2.4"
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z" />
+    <!-- Мінімалістична геометрична блискавка у безпечній зоні -->
+    <path
+        android:fillColor="#F5C94C"
+        android:pathData="M56.5,33 L42,56.5 L52.5,56.5 L49.5,75 L66,51.5 L55.5,51.5 Z" />
+</vector>

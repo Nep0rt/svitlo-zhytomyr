@@ -1,0 +1,14 @@
+# Ключі підпису та локальні секрети (НІКОЛИ не публікувати)
+*.jks
+*.keystore
+keystore.properties
+local.properties
+
+# Збірка та кеші Gradle / Kotlin / IDE
+.gradle/
+.kotlin/
+build/
+app/build/
+.idea/
+*.iml
+.DS_Store
